@@ -14,13 +14,13 @@ Free to run: no paid phone number, no voice API key, no Apple Developer account.
 
 Claude Code can work alone for a long time, until it hits a permission prompt or a question. Then it waits, and if you walked away, it waits for hours. A notification is easy to miss. A ringing phone isn't.
 
-> 📞 **Claude:** "Hi, it's Claude, working on weather-app. I'd like to run a command: npm test. Say yes please or press 1 to approve..."
-> 🧑 **You:** "Yes please."
+> 📞 **Claude:** "Hi, it's Claude, working on weather-app. I'd like to run a command: npm test. Say yes please or press 1 to approve..."<br>
+> 🧑 **You:** "Yes please."<br>
 > 📞 **Claude:** "Approved. I'll carry on. Bye."
 
 And when it matters more:
 
-> 📞 **Claude:** "...I'd like to run a command: git push origin main. This one needs your PIN, because it pushes code to GitHub."
+> 📞 **Claude:** "...I'd like to run a command: git push origin main. This one needs your PIN, because it pushes code to GitHub."<br>
 > 🧑 **You:** *4 8 2 1 #*
 
 ## What it's for
@@ -38,7 +38,7 @@ It isn't the right tool if you need Android, Linux, cloud sessions or calls to a
 
 ## What makes it different
 
-- **Nothing is approved by accident.** Anything not on a short list of harmless actions needs your PIN. A missed call, a hang-up or a misheard answer never approves anything.
+- **Cautious by default.** Anything not on a short list of harmless actions needs your PIN, so a misheard word can't approve it. Missing the call or hanging up never approves anything.
 - **It leaves your permission settings alone.** It only answers the prompts Claude Code would have shown you anyway.
 - **Your speech is transcribed on your Mac**, not by a cloud voice service.
 - **No running costs.** Calls go app to app over the internet through free Linphone accounts.
